@@ -1,8 +1,7 @@
-Retro Pong 1.0.0, the first release.
+Retro Pong 1.0.1
 
-- The 1972 arcade Pong board, rule for rule and sound for sound: eight-segment paddles, the speed steps, the top gap and the silent winning point.
-- Home '75 rules, the 1977 variants (doubles, hockey, handball, foosball, volleyball, basketball, four-way) and a 60-level campaign with bosses.
-- Eight rival characters, Endless wall, Time Attack, Daily Challenge, Survival and Power-ups.
-- Two players on one phone, or two phones over Bluetooth with no internet.
-- Nine skins with CRT effects, instant slow-motion replays, saved rallies, 53 achievements and statistics.
-- No internet permission, no adverts, no tracking. Android 10 or later.
+- Hits now work exactly as on the 1972 board: a ball that clips the corner of a paddle is returned, not lost.
+- Doubles, hockey and foosball: your shot passes your team-mate's paddle.
+- Smarter, better-balanced computer players, rivals and campaign.
+- Volleyball and basketball reworked so every game plays to a finish; four-way is fair to all sides.
+- Games play in landscape by default. Short-paddle campaign levels fixed. Smaller fixes throughout.
